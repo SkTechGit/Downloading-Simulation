@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Download Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="download-card">
+    <h2>Downloading File</h2>
+    <p id="status">Waiting...</p>
+
+    <div class="progress-container">
+      <div class="progress-bar" id="progress"></div>
+    </div>
+
+    <span id="percentage">0%</span>
+
+    <div class="buttons">
+      <button onclick="startDownload()">Start</button>
+      <button onclick="pauseDownload()">Pause</button>
+      <button onclick="resetDownload()">Reset</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
